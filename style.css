@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --main-color: #e2e2e2;
+    --nav-bg: #fff;
+    --btn-bg: #000;
+    --btn-color: #fff;
+    --txt-color: #000;
+    --txt-area: #fff;
+}
+#main.dark-theme {
+    --main-color: #121212;
+    --nav-bg: #1f1f1f;
+    --btn-bg: #f0f0f0;
+    --btn-color: #121212;
+    --txt-color: #fff;
+    --txt-area: #313131;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: sans-serif;
+    color: var(--txt-color);
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-color: var(--main-color);
+}
+
+#nav {
+    height: 12vh;
+    width: 100%;
+    padding: 10px 2.5vw;
+    background-color: var(--nav-bg);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#nav .logo {
+    height: 100%;
+    width: 100px;
+    overflow: hidden;
+}
+#nav .logo img {
+    height: 100%;
+}
+.right {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+#nav button {
+    padding: 12.5px 2vw;
+    background: var(--btn-bg);
+    color: var(--btn-color);
+    border-radius: 5px;
+    font-size: 18px;
+    transition: .5s ease;
+}
+
+#nav button:hover {
+    background: var(--btn-color);
+    border: 2px solid var(--btn-bg);
+    color: var(--btn-bg);
+    cursor: pointer;
+    transition: .5s ease;
+}
+
+#nav i.light {
+    font-size: 30px;
+    cursor: pointer;
+    color: white;
+}
+
+#nav i.dark {
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.container {
+    height: 80vh;
+    padding: 2.5vw;
+}
+
+.container textarea {
+    width: 60%;
+    font-size: 20px;
+    line-height: 30px;
+    resize: none;
+    background-color: var(--txt-area);
+    color: var(--txt-color);
+}
+
+.container h2 {
+    font-size: 28px;
+    margin-top: 2vh;
+    color: var(--txt-color);
+}
